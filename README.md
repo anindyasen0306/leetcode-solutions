@@ -4,6 +4,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/anindyasen0306/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0383-ransom-note](https://github.com/anindyasen0306/leetcode-solutions/tree/master/0383-ransom-note) |
 ## String
 |  |
@@ -17,6 +18,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anindyasen0306/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/anindyasen0306/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/anindyasen0306/leetcode-solutions/tree/master/2271-rearrange-array-elements-by-sign) |
 ## Two Pointers
 |  |
@@ -27,4 +29,8 @@
 |  |
 | ------- |
 | [2271-rearrange-array-elements-by-sign](https://github.com/anindyasen0306/leetcode-solutions/tree/master/2271-rearrange-array-elements-by-sign) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/anindyasen0306/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
